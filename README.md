@@ -4,9 +4,9 @@ A modern, responsive personal portfolio website showcasing my software engineeri
 
 ## Highlights
 
-- **18 Shipped Projects:** Filterable showcase covering hackathon winners, systems & security, health & edge computing, and full-stack web builds with interactive detail modals.
+- **Shipped Projects:** Filterable showcase covering hackathon winners, systems & security, health & edge computing, and full-stack web builds with interactive detail modals.
 - **Live GitHub Integration:** Automatically fetches public repository and follower counts via the GitHub API alongside a live-updating contribution graph.
-- **Verified Credentials Vault:** 42 certifications organized by category (*Industry & Cloud*, *DSA & Core*, *Full-Stack Web*, and *Data & Security*) with exact Credential IDs.
+- **Verified Credentials Vault:** Certifications organized by category (*Industry & Cloud*, *DSA & Core*, *Full-Stack Web*, and *Data & Security*) with exact Credential IDs.
 - **Interactive UI/UX:**
   - **Judge View Toggle:** Executive snapshot highlighting key wins and live demos.
   - **Command Palette (`Ctrl + K` / `Cmd + K`):** Instant keyboard-driven navigation and quick actions.
@@ -43,4 +43,4 @@ A modern, responsive personal portfolio website showcasing my software engineeri
 - **LeetCode:** [leetcode.com/u/swayamshoubinsahoo](https://leetcode.com/u/swayamshoubinsahoo/)
 - **GeeksforGeeks:** [geeksforgeeks.org/profile/swayamntsy](https://www.geeksforgeeks.org/profile/swayamntsy)
 - **X (Twitter):** [@swayam0576](https://x.com/swayam0576)
-- **Email:** swayamshoubin1.sahoo@stu.adamasuniversity.ac.in
+- **Email:** swayam0576@gmail.com
